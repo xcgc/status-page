@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 413,
-    "timeDay": 322,
-    "timeWeek": 308,
-    "timeMonth": 376,
+    "time": 414,
+    "timeDay": 500,
+    "timeWeek": 354,
+    "timeMonth": 382,
     "timeYear": 406,
     "dailyMinutesDown": {
       "2026-08-02": 80,
@@ -32,9 +32,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
     "time": 426,
-    "timeDay": 265,
-    "timeWeek": 346,
-    "timeMonth": 391,
+    "timeDay": 305,
+    "timeWeek": 371,
+    "timeMonth": 378,
     "timeYear": 423,
     "dailyMinutesDown": {
       "2025-12-25": 371,
@@ -60,7 +60,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-10": 837,
+      "2026-12-11": 870,
+      "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -423,8 +424,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   },
   {
@@ -444,7 +444,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-10": 837,
+      "2026-12-11": 870,
+      "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -807,8 +808,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   },
   {
@@ -817,16 +817,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/dns.catto.pictures.ico",
     "slug": "catto-pro-dns",
     "status": "up",
-    "uptime": "95.24%",
+    "uptime": "95.25%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "32.06%",
-    "uptimeMonth": "8.76%",
+    "uptimeWeek": "46.68%",
+    "uptimeMonth": "12.12%",
     "uptimeYear": "77.15%",
     "time": 415,
-    "timeDay": 351,
-    "timeWeek": 4454,
-    "timeMonth": 4454,
-    "timeYear": 427,
+    "timeDay": 431,
+    "timeWeek": 3449,
+    "timeMonth": 3449,
+    "timeYear": 428,
     "dailyMinutesDown": {
       "2026-05-02": 325,
       "2026-05-01": 1440,
@@ -929,11 +929,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.78%",
-    "time": 382,
-    "timeDay": 279,
-    "timeWeek": 357,
-    "timeMonth": 311,
-    "timeYear": 387,
+    "time": 384,
+    "timeDay": 680,
+    "timeWeek": 429,
+    "timeMonth": 325,
+    "timeYear": 389,
     "dailyMinutesDown": {
       "2025-12-25": 371,
       "2026-05-14": 453,
