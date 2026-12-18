@@ -12,7 +12,7 @@
     "uptimeYear": "99.98%",
     "time": 412,
     "timeDay": 585,
-    "timeWeek": 430,
+    "timeWeek": 420,
     "timeMonth": 381,
     "timeYear": 402,
     "dailyMinutesDown": {
@@ -25,22 +25,23 @@
     "url": "https://api.catto.pictures",
     "icon": "https://icons.duckduckgo.com/ip3/api.catto.pictures.ico",
     "slug": "catto-pro-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
-    "time": 426,
-    "timeDay": 348,
-    "timeWeek": 390,
-    "timeMonth": 371,
-    "timeYear": 425,
+    "time": 425,
+    "timeDay": 251,
+    "timeWeek": 371,
+    "timeMonth": 364,
+    "timeYear": 424,
     "dailyMinutesDown": {
       "2025-12-25": 371,
       "2026-05-14": 463,
       "2026-05-17": 321,
-      "2026-05-18": 62
+      "2026-05-18": 62,
+      "2026-12-18": 1
     }
   },
   {
@@ -60,7 +61,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-18": 289,
+      "2026-12-18": 1103,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -444,7 +445,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-18": 289,
+      "2026-12-18": 1103,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -816,15 +817,15 @@
     "url": "https://dns.catto.pictures/healthcheck",
     "icon": "https://icons.duckduckgo.com/ip3/dns.catto.pictures.ico",
     "slug": "catto-pro-dns",
-    "status": "up",
+    "status": "down",
     "uptime": "95.26%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "33.81%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "35.66%",
     "uptimeYear": "77.15%",
     "time": 415,
     "timeDay": 233,
-    "timeWeek": 414,
+    "timeWeek": 412,
     "timeMonth": 1516,
     "timeYear": 430,
     "dailyMinutesDown": {
@@ -915,7 +916,8 @@
       "2026-09-23": 1440,
       "2026-09-22": 1440,
       "2026-09-21": 1440,
-      "2026-09-20": 854
+      "2026-09-20": 854,
+      "2026-12-18": 1
     }
   },
   {
@@ -923,21 +925,22 @@
     "url": "https://upload.catto.pictures/healthcheck",
     "icon": "https://icons.duckduckgo.com/ip3/upload.catto.pictures.ico",
     "slug": "catto-pro-upload-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.75%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.78%",
     "time": 383,
-    "timeDay": 126,
-    "timeWeek": 426,
-    "timeMonth": 335,
-    "timeYear": 390,
+    "timeDay": 127,
+    "timeWeek": 357,
+    "timeMonth": 328,
+    "timeYear": 389,
     "dailyMinutesDown": {
       "2025-12-25": 371,
       "2026-05-14": 453,
-      "2026-05-17": 312
+      "2026-05-17": 312,
+      "2026-12-18": 0
     }
   }
 ]
